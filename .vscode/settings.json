@@ -1,0 +1,10 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  // 启用 ESLint 插件（必须）
+  "eslint.enable": true,
+  // 保存时先格式化（Prettier）再执行 ESLint 修复
+  "editor.formatOnSave": true
+}
