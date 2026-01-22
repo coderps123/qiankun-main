@@ -13,5 +13,6 @@
   "useTabs": false,
   "endOfLine": "lf",
   "ignorePath": ".gnore",
-  "trailingComma": "none"
+  "trailingComma": "none",
+  "singleAttributePerLine": false
 }

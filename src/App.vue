@@ -1,7 +1,9 @@
-<script setup></script>
-
 <template>
-  <div>主应用</div>
+  <RouterView></RouterView>
 </template>
+
+<script setup>
+import { RouterView } from 'vue-router'
+</script>
 
 <style scoped lang="scss"></style>

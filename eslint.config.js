@@ -27,7 +27,12 @@ export default defineConfig([
       },
       parser: vueParser,
       parserOptions: {
-        ecmaVersion: 'latest' // 可选：指定 ES 版本，提升兼容性
+        ecmaVersion: 'latest', // 可选：指定 ES 版本，提升兼容性
+        // 修复4：明确指定 parser 为 JS 解析器，禁用 TS 解析逻辑
+        // parser: js.parser,
+        // 关键：禁用 TS 相关的解析选项
+        project: null, // 关闭 TS 项目校验
+        tsconfigRootDir: null
       }
     },
     ignores: ['node_modules/**/*', 'dist/**/*', 'build/**/*', 'logs/**/*'],

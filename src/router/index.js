@@ -1,12 +1,14 @@
-import { createMemoryHistory, createRouter } from 'vue-router'
+import { createWebHistory, createRouter } from 'vue-router'
 import { resourceRoutes } from './resource'
 import { courseRoutes } from './course'
 
 const Home = () => import('@/pages/home/index.vue')
 
-const routes = [{ path: '/', component: Home }, ...resourceRoutes, ...courseRoutes]
+const routes = [{ path: '/home', component: Home }, ...resourceRoutes, ...courseRoutes]
 
-export const router = createRouter({
-  history: createMemoryHistory(),
+const router = createRouter({
+  history: createWebHistory(),
   routes
 })
+
+export default router
